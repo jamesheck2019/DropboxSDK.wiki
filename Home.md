@@ -13,6 +13,51 @@
 * Upload/Download cancellation support
 
 # Functions:
+* GetToken
+* GetTokenFromCode
+* RevokeToken
+* ContactsDelete
+* ContactsBatchDelete
+* SpaceUsage
+* UserInfo
+* Copy
+* CopyMultiple
+* CopyMultipleStatus
+* Move
+* MoveMultiple
+* MoveMultipleStatus
+* Trash
+* TrashMultiple
+* TrashMultipleStatus
+* Delete
+* Rename
+* Upload
+* UploadFolder
+* UploadRemote
+* UploadRemoteStatus
+* Metadata
+* Thumbnail
+* ThumbnailMultiple
+* Download
+* DownloadAsStream
+* DownloadFolderAsZip
+* CreateNewFolder
+* CreateNewFolderMultiple
+* ListAllFiles
+* ListFolder
+* ListFolderContinue
+* LatestUploadedOrModifiedInFolder
+* Temporary
+* Link
+* LinkWithSettings
+* UnLink
+* Metadata
+* Download
+* Browse
+* DownloadFileFromFolder
+* ListFolder
+* ListContinue
+* ListUser
 
 
 # Code simple:
